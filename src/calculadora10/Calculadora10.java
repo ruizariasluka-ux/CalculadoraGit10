@@ -1,7 +1,9 @@
 package calculadora10;
 
 public class Calculadora10 {
-	/**funcion sumar */
+	/**
+	@author luka ruiz
+	*/
 	public int sumar(int a,int b) {
 		return a+b;
 	}
